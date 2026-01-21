@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya di Instagram</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar Instagram -->
+    <nav class="ig-navbar">
+        <div class="pembungkus-nav">
+            <a href="#" class="logo-merek">Instagram</a>
+            
+            <input type="text" class="kotak-pencarian" placeholder="Cari">
+            
+            <div class="ikon-nav">
+                <a href="#"><i class="fas fa-home"></i></a>
+                <a href="#"><i class="fas fa-paper-plane"></i></a>
+                <a href="#"><i class="fas fa-plus-square"></i></a>
+                <a href="#"><i class="fas fa-compass"></i></a>
+                <a href="#"><i class="fas fa-heart"></i></a>
+                <a href="#" id="ikon-profil"><i class="fas fa-user-circle"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Konten Profil Utama -->
+    <main class="wadah-profil">
+        <!-- Bagian Kepala Profil -->
+        <section class="kepala-profil">
+            <div class="wadah-avatar-profil">
+                <div class="avatar-profil">
+                    <img src="logo.png" alt="Foto Profil">
+                </div>
+            </div>
+            
+            <div class="info-profil">
+                <div class="baris-nama-pengguna">
+                    <h1 class="nama-pengguna">Bydifia</h1>
+                    <button class="tombol-profil utama" id="tombolIkuti">Ikuti</button>
+                    <button class="tombol-profil" id="tombolPesan">Pesan</button>
+                    <button class="tombol-profil" id="tombolLainnya"><i class="fas fa-chevron-down"></i></button>
+                </div>
+                
+                <div class="statistik-profil">
+                    <div class="item-statistik">
+                        <span class="angka-statistik">245</span> postingan
+                    </div>
+                    <div class="item-statistik">
+                        <span class="angka-statistik">15.8k</span> pengikut
+                    </div>
+                    <div class="item-statistik">
+                        <span class="angka-statistik">892</span> mengikuti
+                    </div>
+                </div>
+                
+                <div class="bio-profil">
+                    <h1>Diah Fitrianingsih</h1>
+                    <p>Profesional Make up Artist.</p>
+                    <p>📍 Demak,Semarang</p>
+                    <p>🔗 <a href="https://websitemu.com" target="_blank">pricelist</a></p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Bagian Cerita/Highlights -->
+        <section class="bagian-cerita">
+            <div class="judul-cerita">
+                <h2>Cerita</h2>
+                <a href="#">Lihat Semua</a>
+            </div>
+            
+            <div class="wadah-cerita">
+                <div class="item-cerita">
+                    <div class="avatar-cerita">
+                        <img src="cikatri.jpg" alt="Cerita 1">
+                    </div>
+                    <div class="nama-cerita">Cikatri</div>
+                </div>
+                
+                <div class="item-cerita">
+                    <div class="avatar-cerita">
+                        <img src="galm.jpg" alt="Cerita 2">
+                    </div>
+                    <div class="nama-cerita">Graduation</div>
+                </div>
+                
+                <div class="item-cerita">
+                    <div class="avatar-cerita">
+                        <img src="soft.jpg" alt="Cerita 3">
+                    </div>
+                    <div class="nama-cerita">Daily</div>
+                </div>
+                
+                <div class="item-cerita">
+                    <div class="avatar-cerita">
+                        <img src="creasi.jpeg" alt="Cerita 4">
+                    </div>
+                    <div class="nama-cerita">Creasi</div>
+                </div>
+
+                <div class="item-cerita">
+                    <div class="avatar-cerita">
+                        <img src="pink.jpeg" alt="Cerita 5">
+                    </div>
+                    <div class="nama-cerita">pink</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Tab Profil -->
+        <nav class="tab-profil">
+            <a href="#" class="tab aktif" id="tabPostingan">
+                <i class="fas fa-table-cells-large"></i> POSTINGAN
+            </a>
+            <a href="#" class="tab" id="tabReels">
+                <i class="fas fa-film"></i> REELS
+            </a>
+            <a href="#" class="tab" id="tabDisimpan">
+                <i class="fas fa-bookmark"></i> DISIMPAN
+            </a>
+            <a href="#" class="tab" id="tabDitandai">
+                <i class="fas fa-user-tag"></i> DITANDAI
+            </a>
+        </nav>
+        
+        <!-- Grid Postingan -->
+        <div class="grid-postingan" id="gridPostingan">
+            <!-- Item postingan akan dibuat oleh JavaScript -->
+        </div>
+        
+        <!-- Informasi Kontak untuk Mobile -->
+        <div class="info-kontak-mobile">
+            <h3>Informasi Kontak</h3>
+            <p>Email: email@contoh.com</p>
+            <p>Telepon: +62 812-3456-7890</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
